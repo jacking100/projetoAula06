@@ -1,0 +1,220 @@
+
+*******************************
+*********** PEDIDO ************
+*******************************
+ID Pedido.........: 52fe885d-9ff0-4af6-8c28-a305d17bc7ed
+Data Pedido.......: 2025-08-25
+Status............: Realizado
+Valor TOtal....: R$ 7503,44
+
+--- Cliente ---
+ID............: null
+Nome..........: Isaac Antena Neto
+CPF...........: 200.318.958-79
+Matrícula.....: catarina.delara@yahoo.com
+Email.........: null
+Data Cadastro.: null
+
+--- Produtos ---
+Produto.............: Synergistic Leather Plate
+Preço Unit.......: R$ 345,33
+Quantidade..........: 8
+Subtotal.........: R$ 2762,64
+-----------------------------------------------
+Produto.............: Practical Granite Plate
+Preço Unit.......: R$ 693,58
+Quantidade..........: 4
+Subtotal.........: R$ 2774,32
+-----------------------------------------------
+Produto.............: Mediocre Copper Car
+Preço Unit.......: R$ 983,24
+Quantidade..........: 2
+Subtotal.........: R$ 1966,48
+-----------------------------------------------
+Produto.............: Ergonomic Wooden Gloves
+Preço Unit.......: R$ 382,36
+Quantidade..........: 0
+Subtotal.........: R$ 0,00
+-----------------------------------------------
+
+--- Nota Fisal ---
+ID Nota Fiscal: 9e0bf3bb-7b3c-4e81-878b-92435837ab88
+Tipo Pagamneto: Cartão de crédito
+Valor NF......: R$ 7.503,440000
+=====================================
+
+*******************************
+*********** PEDIDO ************
+*******************************
+ID Pedido.........: aa2cb894-d660-47cb-b6b1-0195a3530ae7
+Data Pedido.......: 2025-08-25
+Status............: Realizado
+Valor TOtal....: R$ 12451,14
+
+--- Cliente ---
+ID............: null
+Nome..........: Ana Sophia Batista
+CPF...........: 129.958.681-18
+Matrícula.....: joao.bernardes@yahoo.com
+Email.........: null
+Data Cadastro.: null
+
+--- Produtos ---
+Produto.............: Enormous Wooden Keyboard
+Preço Unit.......: R$ 698,83
+Quantidade..........: 7
+Subtotal.........: R$ 4891,81
+-----------------------------------------------
+Produto.............: Aerodynamic Paper Keyboard
+Preço Unit.......: R$ 809,21
+Quantidade..........: 5
+Subtotal.........: R$ 4046,05
+-----------------------------------------------
+Produto.............: Fantastic Paper Plate
+Preço Unit.......: R$ 586,72
+Quantidade..........: 4
+Subtotal.........: R$ 2346,88
+-----------------------------------------------
+Produto.............: Ergonomic Aluminum Shoes
+Preço Unit.......: R$ 388,80
+Quantidade..........: 3
+Subtotal.........: R$ 1166,40
+-----------------------------------------------
+
+--- Nota Fisal ---
+ID Nota Fiscal: 508029b1-6a84-4441-accf-a0dac06ab1b3
+Tipo Pagamneto: Cartão de crédito
+Valor NF......: R$ 12.451,140000
+=====================================
+
+*******************************
+*********** PEDIDO ************
+*******************************
+ID Pedido.........: 6d105456-abf6-485f-a8a3-1c8bcd68b4ee
+Data Pedido.......: 2025-08-25
+Status............: Realizado
+Valor TOtal....: R$ 3102,13
+
+--- Cliente ---
+ID............: null
+Nome..........: Talita Hermingues
+CPF...........: 383.878.172-27
+Matrícula.....: milena.dorneles@gmail.com
+Email.........: null
+Data Cadastro.: null
+
+--- Produtos ---
+Produto.............: Awesome Iron Chair
+Preço Unit.......: R$ 269,54
+Quantidade..........: 4
+Subtotal.........: R$ 1078,16
+-----------------------------------------------
+Produto.............: Mediocre Bronze Computer
+Preço Unit.......: R$ 242,62
+Quantidade..........: 0
+Subtotal.........: R$ 0,00
+-----------------------------------------------
+Produto.............: Durable Concrete Hat
+Preço Unit.......: R$ 202,31
+Quantidade..........: 7
+Subtotal.........: R$ 1416,17
+-----------------------------------------------
+Produto.............: Sleek Concrete Plate
+Preço Unit.......: R$ 303,90
+Quantidade..........: 2
+Subtotal.........: R$ 607,80
+-----------------------------------------------
+
+--- Nota Fisal ---
+ID Nota Fiscal: ef46c7e3-e0ef-48f1-bf58-82490d844002
+Tipo Pagamneto: Cartão de crédito
+Valor NF......: R$ 3.102,130000
+=====================================
+
+*******************************
+*********** PEDIDO ************
+*******************************
+ID Pedido.........: 104e0c58-6a9f-4dc4-a9d5-466cabb910ec
+Data Pedido.......: 2025-08-25
+Status............: Realizado
+Valor TOtal....: R$ 7189,26
+
+--- Cliente ---
+ID............: null
+Nome..........: Pedro Lucas Cerqueira
+CPF...........: 178.566.403-21
+Matrícula.....: marcia.gomide@gmail.com
+Email.........: null
+Data Cadastro.: null
+
+--- Produtos ---
+Produto.............: Practical Aluminum Table
+Preço Unit.......: R$ 159,25
+Quantidade..........: 2
+Subtotal.........: R$ 318,50
+-----------------------------------------------
+Produto.............: Awesome Steel Clock
+Preço Unit.......: R$ 258,45
+Quantidade..........: 3
+Subtotal.........: R$ 775,35
+-----------------------------------------------
+Produto.............: Intelligent Concrete Table
+Preço Unit.......: R$ 461,21
+Quantidade..........: 5
+Subtotal.........: R$ 2306,05
+-----------------------------------------------
+Produto.............: Heavy Duty Rubber Shirt
+Preço Unit.......: R$ 473,67
+Quantidade..........: 8
+Subtotal.........: R$ 3789,36
+-----------------------------------------------
+
+--- Nota Fisal ---
+ID Nota Fiscal: 8c1473f7-2bea-4bf9-bc9f-9c0042714244
+Tipo Pagamneto: Cartão de crédito
+Valor NF......: R$ 7.189,260000
+=====================================
+
+*******************************
+*********** PEDIDO ************
+*******************************
+ID Pedido.........: 5bbfef8d-e3f2-484d-89c4-748fdb83718a
+Data Pedido.......: 2025-08-25
+Status............: Realizado
+Valor TOtal....: R$ 13706,61
+
+--- Cliente ---
+ID............: null
+Nome..........: Lorenzo Carneiro Neto
+CPF...........: 072.347.261-72
+Matrícula.....: patricia.castelo@bol.com.br
+Email.........: null
+Data Cadastro.: null
+
+--- Produtos ---
+Produto.............: Aerodynamic Rubber Computer
+Preço Unit.......: R$ 185,21
+Quantidade..........: 6
+Subtotal.........: R$ 1111,26
+-----------------------------------------------
+Produto.............: Durable Aluminum Lamp
+Preço Unit.......: R$ 975,83
+Quantidade..........: 5
+Subtotal.........: R$ 4879,15
+-----------------------------------------------
+Produto.............: Lightweight Rubber Car
+Preço Unit.......: R$ 453,24
+Quantidade..........: 4
+Subtotal.........: R$ 1812,96
+-----------------------------------------------
+Produto.............: Heavy Duty Iron Wallet
+Preço Unit.......: R$ 843,32
+Quantidade..........: 7
+Subtotal.........: R$ 5903,24
+-----------------------------------------------
+
+--- Nota Fisal ---
+ID Nota Fiscal: 93132c09-cf82-4381-8623-8c902ea42aac
+Tipo Pagamneto: Cartão de crédito
+Valor NF......: R$ 13.706,610000
+=====================================
